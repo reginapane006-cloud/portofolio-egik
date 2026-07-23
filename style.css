@@ -1,0 +1,97 @@
+body{
+    background:linear-gradient(rgb(220, 170, 220),rgb(244, 211, 216), rgb(184, 234, 249));
+}
+
+.navbar{
+    background:linear-gradient(#afbcda, plum);
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:25px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:18px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#9dd9f3 !important;
+}
+
+.btn {
+    background-color: plum;
+}
+
+
+
+#education .card{
+    border-radius:18px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    transition:.3s;
+}
+
+.row{
+    justify-content: center;
+}
+
+.project-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.project-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.form-control{
+    padding:12px;
+    border-radius:12px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#2563eb;
+}
+
+#contact i{
+    color:#93ace0;
+    margin-right:10px;
+}
+
+footer{
+    background: #afbcda;
+}
+
+footer i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+footer i:hover{
+    color:#93d2ec;
+}
+
+.box{
+    background-color: #d1d9edb3;
+    border-radius: 10px;
+}
+
+.footer {
+     background:linear-gradient(#afbcda, plum);
+}
